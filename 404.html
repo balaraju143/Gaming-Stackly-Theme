@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>404 | Stackly Gaming</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+
+            min-height:100vh;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            text-align:center;
+
+            overflow:hidden;
+
+            background:
+            radial-gradient(circle at top left,#00e5ff22,transparent 20%),
+            radial-gradient(circle at bottom right,#7c3aed33,transparent 30%),
+            linear-gradient(135deg,#050816,#0b1120,#090e1a);
+
+            color:#fff;
+        }
+
+        .glow{
+            position:absolute;
+            border-radius:50%;
+            filter:blur(120px);
+            animation:float 8s ease-in-out infinite;
+        }
+
+        .glow1{
+            width:300px;
+            height:300px;
+            background:#00e5ff22;
+            top:-100px;
+            left:-100px;
+        }
+
+        .glow2{
+            width:350px;
+            height:350px;
+            background:#7c3aed22;
+            right:-100px;
+            bottom:-100px;
+        }
+
+        .container{
+            max-width:800px;
+            padding:30px;
+            position:relative;
+            z-index:2;
+        }
+
+        .error-code{
+
+            font-size:220px;
+
+            font-weight:800;
+
+            line-height:1;
+
+            background:
+            linear-gradient(
+                90deg,
+                #00e5ff,
+                #7c3aed
+            );
+
+            -webkit-background-clip:text;
+            -webkit-text-fill-color:transparent;
+
+            animation:pulse 2s infinite;
+        }
+
+        h2{
+
+            font-size:45px;
+
+            margin:15px 0;
+
+            letter-spacing:3px;
+        }
+
+        p{
+
+            color:#b8c1ec;
+
+            font-size:18px;
+
+            line-height:1.8;
+
+            max-width:600px;
+
+            margin:0 auto 40px;
+        }
+
+        .btn{
+
+            display:inline-block;
+
+            padding:15px 35px;
+
+            border-radius:50px;
+
+            text-decoration:none;
+
+            font-weight:700;
+
+            background:#00e5ff;
+
+            color:#000;
+
+            transition:.4s ease;
+        }
+
+        .btn:hover{
+
+            transform:translateY(-5px);
+
+            box-shadow:
+            0 0 20px #00e5ff,
+            0 0 40px rgba(0,229,255,.4);
+        }
+
+        @keyframes pulse{
+
+            0%{
+                transform:scale(1);
+            }
+
+            50%{
+                transform:scale(1.05);
+            }
+
+            100%{
+                transform:scale(1);
+            }
+        }
+
+        @keyframes float{
+
+            0%{
+                transform:translateY(0);
+            }
+
+            50%{
+                transform:translateY(-25px);
+            }
+
+            100%{
+                transform:translateY(0);
+            }
+        }
+
+        @media(max-width:768px){
+
+            .error-code{
+                font-size:120px;
+            }
+
+            h2{
+                font-size:30px;
+            }
+
+            p{
+                font-size:16px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+
+    <div class="container">
+
+        <div class="error-code">404</div>
+
+        <h2>MISSION FAILED</h2>
+
+        <p>
+            The page you're looking for has disappeared into the gaming universe.
+            Return to Stackly Gaming and continue your adventure.
+        </p>
+
+        <a href="index.html" class="btn">
+            Back To Home
+        </a>
+
+    </div>
+
+</body>
+
+</html>
