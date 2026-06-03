@@ -102,11 +102,6 @@ body{
 /* Mobile */
 @media(max-width:991px){
 
-    .menu-btn{
-        display:block;
-        z-index:1001;
-    }
-
     .navbar{
 
         position:fixed;
@@ -114,16 +109,11 @@ body{
         top:0;
         left:-100%;
 
-        width:280px;
+        width:65%;
 
         height:100vh;
 
-        background:
-        linear-gradient(
-            135deg,
-            #050816,
-            #0b1120
-        );
+        background:#050816;
 
         display:flex;
 
@@ -131,19 +121,53 @@ body{
 
         justify-content:center;
 
-        align-items:center;
+        align-items:flex-start;
 
-        gap:30px;
+        padding-left:40px;
 
-        transition:.5s ease;
+        gap:35px;
+
+        transition:.4s ease;
 
         z-index:1000;
     }
 
     .navbar.active{
+
         left:0;
     }
 
+    .navbar a{
+
+        font-size:22px;
+
+        font-weight:600;
+    }
+
+}
+
+.menu-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.5);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.4s;
+
+    z-index:999;
+}
+
+.menu-overlay.active{
+
+    opacity:1;
+
+    visibility:visible;
 }
 /* =========================
    HERO
@@ -683,6 +707,34 @@ section{
     color:#00e5ff;
 
     transform:translateY(-3px);
+
+}
+
+@media(max-width:768px){
+
+    .footer-policy{
+
+        display:flex;
+
+        justify-content:center;
+
+        align-items:center;
+
+        gap:20px;
+
+        flex-wrap:nowrap;
+
+        margin-top:20px;
+
+        text-align:center;
+    }
+
+    .footer-policy a{
+
+        font-size:14px;
+
+        white-space:nowrap;
+    }
 
 }
 /* =========================
