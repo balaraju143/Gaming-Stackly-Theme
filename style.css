@@ -72,6 +72,8 @@ body{
     width:auto;
     display:block;
 }
+
+
 .navbar{
     display:flex;
     gap:30px;
@@ -98,14 +100,13 @@ body{
 /* =========================
    MOBILE MENU
 ========================= */
-
 @media(max-width:991px){
 
     .menu-btn{
         display:block;
         z-index:1001;
-        font-size: 30px;
-        cursor: pointer;
+        font-size:30px;
+        cursor:pointer;
     }
 
     .navbar{
@@ -114,7 +115,7 @@ body{
 
         top:0;
 
-        left:-300px;
+        left:-280px;
 
         width:280px;
 
@@ -126,15 +127,15 @@ body{
 
         flex-direction:column;
 
-        justify-content:flex-start;
+        justify-content:center; /* Center menu items vertically */
 
         align-items:flex-start;
 
-        padding:100px 30px;
+        padding-left:40px;
 
-        gap:25px;
+        gap:35px;
 
-        transition:0.4s ease;
+        transition:.4s ease;
 
         z-index:999;
     }
@@ -144,30 +145,32 @@ body{
         left:0;
     }
 
-   .navbar a{
+    .navbar a{
 
-    font-size:20px;
+        font-size:20px;
 
-    font-weight:600;
+        font-weight:600;
 
-    color:#fff;
+        color:#fff;
 
-    text-decoration:none;
+        text-decoration:none;
 
-    transition:.3s;
+        transition:.3s;
+    }
+
 }
-
-/* =========================
-   MENU OVERLAY
-========================= */
 
 .menu-overlay{
 
     position:fixed;
 
     inset:0;
+
     width:100%;
-    background:rgba(0,0,0,.5);
+
+    height:100vh;
+
+    background:rgba(0,0,0,.3);
 
     backdrop-filter:blur(2px);
 
@@ -185,8 +188,6 @@ body{
     opacity:1;
 
     visibility:visible;
-}
-
 }
 /* =========================
    HERO
@@ -690,8 +691,8 @@ section{
 .footer-bottom{
     border-top:1px solid rgba(255,255,255,.08);
 
-    margin-top:50px;
-    padding-top:30px;
+    margin-top:30px;
+    padding-top:20px;
 
     display:flex;
     justify-content:space-between;
@@ -756,6 +757,28 @@ section{
     }
 
 }
+
+
+@media(max-width:768px){
+
+    .footer-social{
+
+        margin-bottom:20px;
+    }
+
+    .footer-bottom{
+
+        margin-top:20px;
+
+        padding-top:15px;
+    }
+
+    .footer-divider{
+
+        margin:20px 0;
+    }
+
+}
 /* =========================
    ANIMATION
 ========================= */
@@ -773,20 +796,7 @@ section{
     }
 
 }
-
-/* =========================
-   MOBILE
-========================= */
-
 @media(max-width:991px){
-
-    .navbar{
-        display:none;
-    }
-
-    .menu-btn{
-        display:block;
-    }
 
     .hero-content h1{
         font-size:45px;
@@ -813,23 +823,6 @@ section{
     }
 
 }
-.navbar.active{
-    position:absolute;
-    top:80px;
-    left:0;
-    width:100%;
-    background:#0b1120;
-    display:flex;
-    flex-direction:column;
-    text-align:center;
-    padding:20px 0;
-    gap:20px;
-}
-
-.navbar a.active{
-    color:#00e5ff;
-}
-
 .logo{
     display:flex;
     align-items:center;
