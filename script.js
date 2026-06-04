@@ -4,17 +4,32 @@
 
 const menuBtn = document.querySelector(".menu-btn");
 const navbar = document.querySelector(".navbar");
+const overlay = document.querySelector(".menu-overlay");
 
 menuBtn.addEventListener("click", () => {
-    navbar.classList.toggle("active");
 
-    if (navbar.classList.contains("active")) {
-        menuBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
-    } else {
-        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    navbar.classList.toggle("active");
+    overlay.classList.toggle("active");
+
+    if(navbar.classList.contains("active")){
+        menuBtn.innerHTML =
+        '<i class="fas fa-times"></i>';
+    }else{
+        menuBtn.innerHTML =
+        '<i class="fas fa-bars"></i>';
     }
+
 });
 
+overlay.addEventListener("click", () => {
+
+    navbar.classList.remove("active");
+    overlay.classList.remove("active");
+
+    menuBtn.innerHTML =
+    '<i class="fas fa-bars"></i>';
+
+});
 // =========================
 // STICKY HEADER
 // =========================

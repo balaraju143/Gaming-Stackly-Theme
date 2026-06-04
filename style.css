@@ -104,6 +104,8 @@ body{
     .menu-btn{
         display:block;
         z-index:1001;
+        font-size: 30px;
+        cursor: pointer;
     }
 
     .navbar{
@@ -112,9 +114,9 @@ body{
 
         top:0;
 
-        left:-70%;
+        left:-300px;
 
-        width:65%;
+        width:280px;
 
         height:100vh;
 
@@ -128,13 +130,13 @@ body{
 
         align-items:flex-start;
 
-        padding:120px 0 0 40px;
+        padding:100px 30px;
 
-        gap:35px;
+        gap:25px;
 
-        transition:.4s ease;
+        transition:0.4s ease;
 
-        z-index:1000;
+        z-index:999;
     }
 
     .navbar.active{
@@ -142,17 +144,17 @@ body{
         left:0;
     }
 
-    .navbar a{
+   .navbar a{
 
-        font-size:22px;
+    font-size:20px;
 
-        font-weight:600;
+    font-weight:600;
 
-        color:#fff;
+    color:#fff;
 
-        text-decoration:none;
-    }
+    text-decoration:none;
 
+    transition:.3s;
 }
 
 /* =========================
@@ -164,8 +166,8 @@ body{
     position:fixed;
 
     inset:0;
-
-    background:rgba(0,0,0,.15);
+    width:100%;
+    background:rgba(0,0,0,.5);
 
     backdrop-filter:blur(2px);
 
@@ -173,9 +175,9 @@ body{
 
     visibility:hidden;
 
-    transition:.4s ease;
+    transition:.3s;
 
-    z-index:999;
+    z-index:998;
 }
 
 .menu-overlay.active{
@@ -183,6 +185,8 @@ body{
     opacity:1;
 
     visibility:visible;
+}
+
 }
 /* =========================
    HERO
